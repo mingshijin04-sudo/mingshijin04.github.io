@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tactical AI Lab — Real-Time Tactical AI &amp; Simulation Systems</title>
+  <meta name="description" content="Tactical AI Lab is an independent R&D studio building multi-agent AI architectures, large-scale combined-arms simulation environments, destructible scene interactions, and AI-assisted modding toolchains.">
+  <meta name="theme-color" content="#070a0f">
+  <meta property="og:title" content="Tactical AI Lab">
+  <meta property="og:description" content="Independent R&D studio focused on multi-agent tactical AI, combined-arms simulation, destructible environments, and AI-assisted modding toolchains.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://tacticalailab.agency">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%230b1018'/%3E%3Cpath d='M16 4v6M16 22v6M4 16h6M22 16h6' stroke='%2338bdf8' stroke-width='2' stroke-linecap='square'/%3E%3Ccircle cx='16' cy='16' r='6' fill='none' stroke='%23e2e8f0' stroke-width='1.5'/%3E%3Ccircle cx='16' cy='16' r='2' fill='%23f59e0b'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grid-backdrop" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Tactical AI Lab Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 28 28" width="24" height="24" fill="none">
+            <rect x="1" y="1" width="26" height="26" rx="3" stroke="currentColor" stroke-opacity="0.35"/>
+            <path d="M14 4.5v4.5M14 19v4.5M4.5 14H9M19 14h4.5" stroke="#38bdf8" stroke-width="1.8" stroke-linecap="square"/>
+            <circle cx="14" cy="14" r="4.5" stroke="#e2e8f0" stroke-width="1.3"/>
+            <circle cx="14" cy="14" r="1.5" fill="#f59e0b"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">TACTICAL AI LAB</span>
+          <span class="brand-tag">SIMULATION &amp; AUTONOMY R&amp;D</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <a href="#capabilities">Capabilities</a>
+        <a href="#progress">R&amp;D Status</a>
+        <a href="#stack">Tech Stack</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>INDEPENDENT GAME AI &amp; SIMULATION LABORATORY</span>
+          </div>
+
+          <h1>Autonomous Multi-Agent Systems for Real-Time Tactical Simulation.</h1>
+
+          <p class="hero-lead">
+            Tactical AI Lab engineers deterministic decision architectures, large-scale combined-arms simulation environments, runtime destructible scene interaction, and AI-assisted modding toolchains for next-generation tactical games.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="mailto:founder@tacticalailab.agency?subject=Tactical%20AI%20Lab%20%E2%80%94%20Technical%20Inquiry">
+              <span>Initiate Inquiry</span>
+              <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+            <a class="btn btn-secondary" href="#capabilities">
+              <span>Research Pillars</span>
+            </a>
+          </div>
+
+          <dl class="hero-metrics" aria-label="Laboratory engineering focus">
+            <div class="metric-item">
+              <dt>Architecture</dt>
+              <dd>Multi-Agent HTN &amp; Utility AI</dd>
+            </div>
+            <div class="metric-item">
+              <dt>Simulation Scale</dt>
+              <dd>Combined-Arms Theater Maps</dd>
+            </div>
+            <div class="metric-item">
+              <dt>Runtime</dt>
+              <dd>Dynamic Destruction &amp; NavMesh</dd>
+            </div>
+          </dl>
+        </div>
+
+        <aside class="schematic-card" aria-label="Tactical simulation architecture overview">
+          <div class="schematic-header">
+            <span class="mono-label">SYS // TACTICAL_KERNEL_OVERVIEW</span>
+            <span class="badge-live">ONLINE</span>
+          </div>
+
+          <div class="schematic-canvas">
+            <svg viewBox="0 0 420 260" width="420" height="260" role="img" aria-label="Stylized schematic showing multi-agent coordination nodes, terrain contours, and dynamic cover sectors">
+              <defs>
+                <pattern id="minorGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+                  <path d="M 20 0 L 0 0 0 20" fill="none" stroke="rgba(148,163,184,0.10)" stroke-width="0.75"/>
+                </pattern>
+                <radialGradient id="radarGlow" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+                  <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+                </radialGradient>
+              </defs>
+
+              <rect width="420" height="260" fill="#080d14"/>
+              <rect width="420" height="260" fill="url(#minorGrid)"/>
+
+              <!-- Topographic contour curves -->
+              <path d="M 18 212 C 88 188, 128 198, 198 164 C 258 134, 315 142, 402 104" fill="none" stroke="rgba(56,189,248,0.18)" stroke-width="1"/>
+              <path d="M 18 232 C 102 204, 148 216, 218 182 C 282 152, 336 160, 402 128" fill="none" stroke="rgba(56,189,248,0.12)" stroke-width="1"/>
+              <path d="M 32 72 C 110 54, 152 84, 224 68 C 288 54, 336 62, 396 42" fill="none" stroke="rgba(148,163,184,0.16)" stroke-width="1" stroke-dasharray="3 3"/>
+
+              <!-- Influence field / sensor range -->
+              <circle cx="210" cy="130" r="88" fill="url(#radarGlow)"/>
+              <circle cx="210" cy="130" r="88" fill="none" stroke="rgba(56,189,248,0.25)" stroke-width="1" stroke-dasharray="4 4"/>
+              <circle cx="210" cy="130" r="46" fill="none" stroke="rgba(56,189,248,0.18)" stroke-width="1"/>
+
+              <!-- Destructible zone polygon -->
+              <polygon points="184,104 236,96 248,144 196,154" fill="rgba(245,158,11,0.10)" stroke="#f59e0b" stroke-width="1.2" stroke-dasharray="3 2"/>
+              <line x1="196" y1="122" x2="238" y2="128" stroke="rgba(245,158,11,0.55)" stroke-width="1"/>
+
+              <!-- Command & maneuver links -->
+              <polyline points="82,184 148,146 210,130" fill="none" stroke="#38bdf8" stroke-width="1.5"/>
+              <polyline points="82,184 156,194 266,174 334,116" fill="none" stroke="rgba(56,189,248,0.65)" stroke-width="1.2" stroke-dasharray="5 3"/>
+              <line x1="210" y1="130" x2="316" y2="78" stroke="rgba(226,232,240,0.45)" stroke-width="1.1"/>
+              <line x1="148" y1="146" x2="126" y2="86" stroke="rgba(226,232,240,0.35)" stroke-width="1.1"/>
+
+              <!-- Tactical agent nodes -->
+              <g>
+                <rect x="74" y="176" width="16" height="16" rx="2" fill="#0b1524" stroke="#38bdf8" stroke-width="1.5"/>
+                <circle cx="82" cy="184" r="3" fill="#38bdf8"/>
+                <text x="62" y="206" fill="#94a3b8" font-family="ui-monospace, Consolas, monospace" font-size="9">HQ_PLANNER</text>
+              </g>
+
+              <g>
+                <circle cx="148" cy="146" r="5" fill="#0b1524" stroke="#38bdf8" stroke-width="1.5"/>
+                <text x="155" y="162" fill="#cbd5e1" font-family="ui-monospace, Consolas, monospace" font-size="8.5">SQD_A</text>
+              </g>
+
+              <g>
+                <circle cx="126" cy="86" r="4.5" fill="#0b1524" stroke="#e2e8f0" stroke-width="1.3"/>
+                <text x="104" y="75" fill="#94a3b8" font-family="ui-monospace, Consolas, monospace" font-size="8.5">RECON_02</text>
+              </g>
+
+              <g>
+                <polygon points="316,71 323,83 309,83" fill="#0b1524" stroke="#38bdf8" stroke-width="1.4"/>
+                <text x="292" y="65" fill="#cbd5e1" font-family="ui-monospace, Consolas, monospace" font-size="8.5">AIR_SUPPORT</text>
+              </g>
+
+              <g>
+                <rect x="328" y="110" width="12" height="12" fill="#0b1524" stroke="#38bdf8" stroke-width="1.4"/>
+                <text x="314" y="136" fill="#cbd5e1" font-family="ui-monospace, Consolas, monospace" font-size="8.5">ARMOR_FLANK</text>
+              </g>
+
+              <g>
+                <circle cx="210" cy="130" r="4" fill="#f59e0b"/>
+                <text x="180" y="90" fill="#f59e0b" font-family="ui-monospace, Consolas, monospace" font-size="8.5">BREACH_SECTOR</text>
+              </g>
+
+              <!-- Corner registration marks -->
+              <path d="M 10 22 L 10 10 L 22 10" fill="none" stroke="rgba(148,163,184,0.45)" stroke-width="1"/>
+              <path d="M 398 10 L 410 10 L 410 22" fill="none" stroke="rgba(148,163,184,0.45)" stroke-width="1"/>
+              <path d="M 10 238 L 10 250 L 22 250" fill="none" stroke="rgba(148,163,184,0.45)" stroke-width="1"/>
+              <path d="M 398 250 L 410 250 L 410 238" fill="none" stroke="rgba(148,163,184,0.45)" stroke-width="1"/>
+            </svg>
+          </div>
+
+          <div class="schematic-telemetry">
+            <div class="telemetry-cell">
+              <span class="telemetry-key">PLANNING LAYER</span>
+              <span class="telemetry-val">Theater &rarr; Squad &rarr; Agent</span>
+            </div>
+            <div class="telemetry-cell">
+              <span class="telemetry-key">NAVMESH SYNC</span>
+              <span class="telemetry-val">Tile-Incremental</span>
+            </div>
+            <div class="telemetry-cell">
+              <span class="telemetry-key">TICK MODEL</span>
+              <span class="telemetry-val">Fixed-Step Deterministic</span>
+            </div>
+            <div class="telemetry-cell">
+              <span class="telemetry-key">MOD PIPELINE</span>
+              <span class="telemetry-val">Schema + AI Validation</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- CORE TECHNICAL DIRECTIONS -->
+    <section id="capabilities" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-index">01 // CORE RESEARCH PILLARS</span>
+          <h2>Engineering Disciplines</h2>
+          <p class="section-desc">
+            Four tightly coupled technical tracks designed to make large-scale real-time tactical simulations legible, adaptive, and extensible.
+          </p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="pillar-card">
+            <div class="card-top">
+              <span class="card-code">PILLAR 01</span>
+              <span class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <circle cx="12" cy="5" r="2.5"/>
+                  <circle cx="5" cy="18" r="2.5"/>
+                  <circle cx="19" cy="18" r="2.5"/>
+                  <path d="M10.8 7.2L6.2 15.8M13.2 7.2l4.6 8.6M7.5 18h9"/>
+                </svg>
+              </span>
+            </div>
+            <h3>Multi-Agent Tactical AI Architecture</h3>
+            <p>
+              Hierarchical command and decision frameworks combining Utility AI, Goal-Oriented Action Planning (GOAP), and spatial influence maps. Squads coordinate suppression, flanking maneuvers, reconnaissance sharing, and dynamic regrouping under imperfect fog-of-war telemetry.
+            </p>
+            <ul class="tag-list">
+              <li>HTN &amp; GOAP</li>
+              <li>Influence Maps</li>
+              <li>Squad Doctrine</li>
+            </ul>
+          </article>
+
+          <article class="pillar-card">
+            <div class="card-top">
+              <span class="card-code">PILLAR 02</span>
+              <span class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M3 6.5L9 4l6 2.5L21 4v13.5L15 20l-6-2.5L3 20V6.5z"/>
+                  <path d="M9 4v13.5M15 6.5V20"/>
+                </svg>
+              </span>
+            </div>
+            <h3>Large-Scale Combined-Arms Simulation</h3>
+            <p>
+              High-density operational maps engineered for simultaneous infantry, armored formations, indirect fire ballistics, rotary/fixed-wing air corridors, and supply lines. Built on spatial partitioning and data-oriented simulation ticks to sustain predictable frame budgets.
+            </p>
+            <ul class="tag-list">
+              <li>Combined-Arms Scale</li>
+              <li>Line-of-Sight Grids</li>
+              <li>Spatial Partitioning</li>
+            </ul>
+          </article>
+
+          <article class="pillar-card">
+            <div class="card-top">
+              <span class="card-code">PILLAR 03</span>
+              <span class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <polygon points="12 3 21 8 21 16 12 21 3 16 3 8 12 3"/>
+                  <path d="M12 3v8m0 0l7 4m-7-4l-7 4M12 11v10"/>
+                </svg>
+              </span>
+            </div>
+            <h3>Destructible Scene &amp; Terrain Interaction</h3>
+            <p>
+              Runtime structural breaching, terrain deformation, debris cover generation, and dynamic occlusion updates. Local navigation tiles and tactical cover graphs incrementally recompute so autonomous units immediately exploit newly created sightlines and rubble.
+            </p>
+            <ul class="tag-list">
+              <li>Incremental NavMesh</li>
+              <li>Dynamic Cover Graph</li>
+              <li>Fracture &amp; Occlusion</li>
+            </ul>
+          </article>
+
+          <article class="pillar-card">
+            <div class="card-top">
+              <span class="card-code">PILLAR 04</span>
+              <span class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M4 7h16M4 12h10M4 17h13"/>
+                  <path d="M17 14l3 3-3 3"/>
+                </svg>
+              </span>
+            </div>
+            <h3>AI-Assisted Modding Toolchains</h3>
+            <p>
+              Structured scenario compilers, procedural terrain-to-tactical-metadata analyzers, and AI-assisted scripting workflows. Automated headless soak tests validate pathing connectivity, unit balance, and mission triggers before community content ships.
+            </p>
+            <ul class="tag-list">
+              <li>Declarative DSL</li>
+              <li>Automated Scenario QA</li>
+              <li>Creator Tooling</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CURRENT R&D PROGRESS & TECH STACK -->
+    <section id="progress" class="section section-alt">
+      <div class="container">
+        <div class="split-layout">
+          <!-- R&D Progress Column -->
+          <div class="panel">
+            <div class="panel-head">
+              <span class="section-index">02 // LAB LOG</span>
+              <h2>Current R&amp;D Progress</h2>
+              <p class="panel-desc">Active engineering tracks and internal validation benchmarks.</p>
+            </div>
+
+            <div class="milestone-list">
+              <div class="milestone-item">
+                <div class="milestone-meta">
+                  <span class="mono-id">TRK-01</span>
+                  <span class="status-pill status-active">IN VALIDATION</span>
+                </div>
+                <h3>Hierarchical Squad Coordination Kernel</h3>
+                <p>
+                  Coupled theater-level objective allocation with local bounding-overwatch and suppression reasoning across 200+ concurrent tactical entities in headless stress runs.
+                </p>
+              </div>
+
+              <div class="milestone-item">
+                <div class="milestone-meta">
+                  <span class="mono-id">TRK-02</span>
+                  <span class="status-pill status-proto">ACTIVE PROTOTYPE</span>
+                </div>
+                <h3>Combined-Arms Operational Map Framework</h3>
+                <p>
+                  Multi-resolution elevation, road-network, and visibility queries supporting mixed armor, infantry, indirect fire, and aerial observation within deterministic simulation ticks.
+                </p>
+              </div>
+
+              <div class="milestone-item">
+                <div class="milestone-meta">
+                  <span class="mono-id">TRK-03</span>
+                  <span class="status-pill status-bench">BENCHMARKING</span>
+                </div>
+                <h3>Destruction-Aware NavMesh &amp; Cover Rebuild</h3>
+                <p>
+                  Tiled spatial invalidation pipeline regenerating walkable polygons, breach openings, and directional cover nodes in response to structural collapse and cratering.
+                </p>
+              </div>
+
+              <div class="milestone-item">
+                <div class="milestone-meta">
+                  <span class="mono-id">TRK-04</span>
+                  <span class="status-pill status-beta">INTERNAL TOOLING</span>
+                </div>
+                <h3>AI-Assisted Scenario &amp; Mod Validation Harness</h3>
+                <p>
+                  Schema-driven mission authoring and automated simulation replay diagnostics detecting unreachable sectors, stalled behavior states, and scripted trigger deadlocks.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tech Stack Column -->
+          <div id="stack" class="panel">
+            <div class="panel-head">
+              <span class="section-index">03 // ENGINEERING STACK</span>
+              <h2>Technology &amp; Architecture Overview</h2>
+              <p class="panel-desc">Low-overhead systems designed for determinism, profiling clarity, and portable engine integration.</p>
+            </div>
+
+            <div class="stack-groups">
+              <div class="stack-group">
+                <h3>Simulation Core &amp; Runtime</h3>
+                <div class="stack-items">
+                  <span class="stack-chip">C++20</span>
+                  <span class="stack-chip">Rust</span>
+                  <span class="stack-chip">Data-Oriented ECS</span>
+                  <span class="stack-chip">Fixed-Step Determinism</span>
+                  <span class="stack-chip">SIMD Spatial Queries</span>
+                </div>
+              </div>
+
+              <div class="stack-group">
+                <h3>AI &amp; Decision Systems</h3>
+                <div class="stack-items">
+                  <span class="stack-chip">Hierarchical Task Networks</span>
+                  <span class="stack-chip">Utility Scoring</span>
+                  <span class="stack-chip">GOAP Planners</span>
+                  <span class="stack-chip">Tactical Influence Maps</span>
+                  <span class="stack-chip">Formation &amp; Steering</span>
+                </div>
+              </div>
+
+              <div class="stack-group">
+                <h3>World, Physics &amp; Navigation</h3>
+                <div class="stack-items">
+                  <span class="stack-chip">Tiled Dynamic NavMesh</span>
+                  <span class="stack-chip">BVH / Spatial Hashing</span>
+                  <span class="stack-chip">Raycast LOS &amp; Ballistics</span>
+                  <span class="stack-chip">Structural Fracture Graphs</span>
+                  <span class="stack-chip">Cover &amp; Sector Evaluation</span>
+                </div>
+              </div>
+
+              <div class="stack-group">
+                <h3>Modding &amp; Automated QA Pipeline</h3>
+                <div class="stack-items">
+                  <span class="stack-chip">Lua / JSON-Schema DSL</span>
+                  <span class="stack-chip">Python Tooling</span>
+                  <span class="stack-chip">LLM-Assisted Scripting</span>
+                  <span class="stack-chip">Headless Soak Testing</span>
+                  <span class="stack-chip">Telemetry Replay Diffs</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="principle-box">
+              <span class="mono-label">ENGINEERING PRINCIPLE</span>
+              <p>
+                Every subsystem is built to be observable under headless batch simulation—prioritizing deterministic replay, bounded per-tick CPU cost, and clean data boundaries for modders and partner teams.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="contact-box">
+          <div class="contact-copy">
+            <span class="section-index">04 // DIRECT CHANNEL</span>
+            <h2>Research Partnerships &amp; Technical Inquiries</h2>
+            <p>
+              Available for studio collaboration, custom tactical AI architecture, simulation prototyping, and technical advisory. Reach out directly with your project scope or research objective.
+            </p>
+          </div>
+
+          <div class="contact-action">
+            <span class="contact-label">PRIMARY EMAIL</span>
+            <a class="contact-email" href="mailto:founder@tacticalailab.agency">founder@tacticalailab.agency</a>
+            <a class="btn btn-primary btn-full" href="mailto:founder@tacticalailab.agency?subject=Tactical%20AI%20Lab%20%E2%80%94%20Partnership%20Inquiry">
+              <span>Send Email</span>
+              <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+            <span class="contact-meta">DOMAIN: tacticalailab.agency &bull; DIRECT FOUNDER INBOX</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <span class="footer-brand">TACTICAL AI LAB</span>
+        <span class="footer-sep" aria-hidden="true">/</span>
+        <span class="footer-domain">tacticalailab.agency</span>
+      </div>
+      <div class="footer-right">
+        <a href="mailto:founder@tacticalailab.agency">founder@tacticalailab.agency</a>
+        <span class="footer-copy">&copy; 2026 Tactical AI Lab. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
